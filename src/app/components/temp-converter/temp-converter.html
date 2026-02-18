@@ -1,0 +1,17 @@
+<div class="container">
+  <div class="form">
+    <h2>Temperature Converter</h2>
+    <hr />
+    <div class="cel">
+      <label for="celi">celsius</label>
+      <input type="number" id="celi" [(ngModel)]="celiTemp" (input)="onCelsiusChange()" />
+    </div>
+
+    <div class="fah">
+      <label for="fahren">Fahrenheit</label>
+      <input type="number" id="fahren" [(ngModel)]="fahTemp" (input)="onFahrenheitChange()" />
+    </div>
+
+   <p>entre temp on celsius or fahrenheit and it will convert automatically</p>
+  </div>
+</div>

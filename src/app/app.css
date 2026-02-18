@@ -1,0 +1,16 @@
+/* :host {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+app-diplay-name {
+  flex: 1;
+  min-width: 300px;
+}
+
+app-gallery {
+  flex: 1;
+  min-width: 300px;
+} */

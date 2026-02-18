@@ -1,0 +1,11 @@
+<div class="container">
+  <div class="show">
+    <img [src]="path" />
+  </div>
+  <div class="buttons">
+    <input type="button" value="Slide" (click)="startDisplay()" />
+    <input type="button" value="Stop" (click)="stopDisplay()" />
+    <input type="button" value="Next" (click)="nextImage()" />
+    <input type="button" value="Previous" (click)="previousImage()" />
+  </div>
+</div>
